@@ -1,0 +1,17 @@
+{
+  "brand": "CRDMO",
+  "primary_keyword": "pharma cdmo services",
+  "meta_title_max_chars": 60,
+  "meta_description_max_chars": 160,
+  "meta_title_position": "start",
+  "slug_max_words": 5,
+  "enforce_kw_in_desc": true,
+  "enforce_kw_in_alt": true,
+  "require_article_schema": true,
+  "required_h2_sections": [
+    "Overview of CDMO Services",
+    "CDMO Process Steps",
+    "Quality & Regulatory Compliance",
+    "Case Studies"
+  ]
+}
